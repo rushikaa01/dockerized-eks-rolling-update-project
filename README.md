@@ -1,10 +1,7 @@
 # Dockerized Application Deployment on AWS EKS with Rolling Updates
 
 ## Created By
-Sakshi Pardeshi
-
-## AWS Account ID
-142039336074
+Rushika Jambhale
 
 ## ECR Repository
 142039336074.dkr.ecr.ap-south-1.amazonaws.com/eks-rolling-app
